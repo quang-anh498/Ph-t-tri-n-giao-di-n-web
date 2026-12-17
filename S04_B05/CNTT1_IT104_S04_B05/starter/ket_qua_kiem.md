@@ -15,7 +15,7 @@ Ghi điều bạn đọc được trên máy của mình, không chép từ tài
 | Gửi thử 2, mật khẩu gõ 7 ký tự: con trỏ dừng ở ô nào | Nếu mật khẩu chỉ gõ 7 ký tự thì con trỏ vẫn dừng ở ô mật khẩu. |
 | Gửi thử 3, điền đủ và đúng: thanh địa chỉ hiện gì sau khi bấm | Thanh địa chỉ chỉ hiện sau khi bấm "Đặt mua".  |
 | Gửi thử 4, đổi tạm `method` thành `get` rồi gửi như lần 3: thanh địa chỉ hiện gì, mật khẩu có nằm trên đó không | Nếu đổi 'method' thành 'get' thì khi người dùng ấn đặt hàng thì thông tin người dùng sẽ hiện trên thanh địa chỉ và mật khẩu.  |
-| Ngăn Accessibility: số vùng và tên vai trò từng vùng | <header>, <nav>, <main>, <aside>, <footer>, <form> . 
+| Ngăn Accessibility: số vùng và tên vai trò từng vùng | header, nav, main, aside, footer, form. 
 | Ngăn Accessibility: tên của ô mật khẩu |  type="password" id="mat-khau" name="mat_khau" |
 | Chế độ thiết bị 390 px và bề rộng 1280 px: có phải cuộn ngang không | Không |
 
