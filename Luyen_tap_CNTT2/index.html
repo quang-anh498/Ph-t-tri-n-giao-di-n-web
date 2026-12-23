@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        Xưởng Nâu <a href="#">Đăng ký</a>
+        <h1>Chụp ảnh Phố</h1>
+        <nav>
+            <img src="images/cam.svg" alt="Ảnh ánh sáng và góc máy" width="400px" height="170px">
+            <p>Ánh sáng và góc máy. <strong>Chỉ còn 8 chỗ.</strong></p>
+            <ul>
+                <li>Chụp ngược sáng</li>
+                <li>Bố cục đường phó</li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+    <section>
+        <h2>Lịch học</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Ca</th>
+                    <th>Giờ</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Sáng</td>
+                    <td>08:00</td>
+                </tr>
+                <tr>
+                    <td>Chiều</td>
+                    <td>14:00</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+    <section>
+        <h2>Đăng ký</h2>
+        <form action=tiem_kiếm">
+            <label for="ho-ten">Họ tên</label>
+            <input type="text" id="ho-ten" name="ho_ten">
+        </form>
+        <br>
+        <form action="email">
+            <label for="email">Email</label>
+            <input type="text" name="email" id="Email">
+        </form>
+        <br>
+        <label for="chon-ca-hoc">Ca học</label>
+        <select name="ca_hoc" id="ca-hoc">
+            <option value="">Sáng</option>
+            <option value="">Chiều</option>
+        </select>
+        <br>
+        <br>
+        <button>Giữ chỗ</button>
+    </section>
+    </main>
+    <footer>
+        <p>Liên hệ Xưởng Nâu tại sảnh B</p>
+    </footer>
+</body>
+</html>

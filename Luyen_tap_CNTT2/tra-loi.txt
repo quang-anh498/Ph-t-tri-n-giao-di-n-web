@@ -1,0 +1,31 @@
+Họ tên: Đặng Quang Anh
+Mã sinh viên : RK2600117
+Lớp: Ks26-CNTT1
+Mã đề A
+
+Câu 1: Vì
+- Đường dẫn liên kết chưa đúng lên dẫn đến tình trạng trang mất màu.
+  + <link rel="stylesheet" href="../css/style.css">
+- Nếu sửa màu trong Elements rồi tải lại màu sẽ không còn. Để có thể lưu lâu dài em sẽ lưu lại ở một file css riêng và dùng đường dẫn để dẫn nó vào.
+- Em sẽ sửa ở file css.
+
+Câu 2
+- Đường dẫn kèm chuỗi truy vẫn tìm :
+/tim?buoisang
+- Sửa lại 
+<form action="/tim" method="get">
+<label for="q">Từ khóa</label>
+<input id="q" name="q" value="anh pho">
+<input type="radio" name="buoi" value="sang" checked>
+<input type="checkbox" name="tang" value="1">
+<button>Tìm</button>
+</form>
+- Viết lại đường dẫn
+/tim?q=anh+pho&buoi=sang
+Vì trong html ô form chỉ gửi được khi đang được chọn.
+
+Câu 3
+- Chữ A có màu : teal.
+- Chữ B có màu : purple.
+Vì chữ A và B đã được bọc trong *.note { color: teal; } và p { color: purple; }* .
+- Muốn đổi màu chữ A sang màu khác ta dùng : p .note { color: navy; }
