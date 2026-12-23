@@ -26,6 +26,8 @@ h1 {
   padding: 1rem 1.25rem 1.5rem;
   border-width: 1px 1px 1px 6px;
   border-radius: 10px;
+  border: 1px solid #d8cfc4;
+  border-left: 6px solid #b4532a;
 }
 
 .dish-name {
