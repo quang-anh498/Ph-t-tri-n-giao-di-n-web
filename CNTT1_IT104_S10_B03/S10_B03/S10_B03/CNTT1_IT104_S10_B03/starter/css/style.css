@@ -1,0 +1,78 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Mulish, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #1c2a36;
+  background-color: #f4f7fa;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Quicksand, Arial, sans-serif;
+  color: #1f5f8b;
+}
+/* Là phần đầu trang  */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 24px;
+  background-color: #ffffff;
+  align-items: center;
+  border-bottom: 1px solid #d3dde6;
+}
+/* Phần logo và meu  */
+.logo {
+  font-family: Quicksand, Arial, sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: #1f5f8b;
+}
+
+.main-nav ul {
+  flex-wrap: wrap;
+  gap: 16px;
+  list-style: none;
+  display: flex;
+  margin: 0px;
+  padding: 0px;
+}
+
+.main-nav a {
+  text-decoration: none;
+  font-weight: 700;
+  color: #1f5f8b;
+}
+/* Phàn thân trang chứa các nội dung */
+.shop-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.search-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cart-link {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 700;
+  list-style: none;
+  color: #1c2a36;
+  background-color: #ffd23f;
+  text-decoration: none;
+}
+
