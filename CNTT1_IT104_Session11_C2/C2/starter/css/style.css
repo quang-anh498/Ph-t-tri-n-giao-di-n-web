@@ -1,0 +1,70 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: 'Be Vietnam Pro', Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #1f2a24;
+  background-color: #f2f7f3;
+}
+
+.page {
+  width: 92%;
+  margin: 0 auto;
+}
+
+.site-header {
+  padding: 1rem 0;
+}
+
+.site-name {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #17603a;
+}
+
+.tagline {
+  margin: 0;
+  color: #1f2a24;
+}
+
+h1 {
+  font-size: 1.75rem;
+  line-height: 1.3;
+  color: #17603a;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 1.25rem;
+  color: #17603a;
+}
+
+.route-card {
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border: 2px solid #9cc5ad;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+.side-note {
+  width: 480px;
+  padding: 0.75rem;
+  border-left: 4px solid #17603a;
+  background-color: #e3efe7;
+  width: 50%;
+}
+
+.side-note p {
+  margin: 0;
+}
+
+.site-footer {
+  padding: 1rem 0;
+  font-size: 0.875rem;
+}
